@@ -36,7 +36,7 @@ Autonomous coding agents can burn \$50 in 10 minutes if stuck in an infinite loo
 irm https://github.com | iex
 ```
 
-Or download **[TokenPulse-Setup-x64.msi](https://github.com)** above.
+Or download **[TokenPulse-Setup-x64.msi](https://github.com/elsyegvirre/TokenPulse/releases/download/v1.0.0/TokenPulse-Setup-x64.msi)** above.
 
 ### Connect Your Tools
 Point any OpenAI-compatible tool to TokenPulse's local proxy:
