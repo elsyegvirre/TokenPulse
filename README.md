@@ -3,12 +3,12 @@
 **Real-time AI spend tracker & budget kill-switch in your system tray.**  
 Monitor token usage across OpenAI, Anthropic, OpenRouter, and local Ollama models — and automatically freeze runaway AI agents before they drain your balance.
 
-[![Release](https://shields.io)](https://github.com)
+[![Release](https://shields.io)](https://github.com/elsyegvirre/TokenPulse/releases/)
 
 ### 📥 Direct Downloads (Windows)
 
-[![Download MSI Installer](https://shields.io)](https://github.com)
-[![Download PS1 Script](https://shields.io)](https://github.com)
+[![Download MSI Installer](https://shields.io)](https://github.com/elsyegvirre/TokenPulse/releases/download/v1.0.0/TokenPulse-Setup-x64.msi)
+[![Download PS1 Script](https://shields.io)](https://github.com/elsyegvirre/TokenPulse/releases/download/v1.0.0/install.ps1)
 
 ---
 
